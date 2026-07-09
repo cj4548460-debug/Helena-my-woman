@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>For Helena ❤️</title><link href='https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap' rel='stylesheet'><style>
+body{margin:0;font-family:Poppins,sans-serif;background:linear-gradient(-45deg,#ff4d6d,#ff758f,#ff99ac,#ff4d6d);background-size:400% 400%;animation:bg 15s ease infinite;color:#fff;text-align:center;overflow:hidden}
+@keyframes bg{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+img{width:280px;height:280px;object-fit:cover;border-radius:50%;border:8px solid #fff;margin:20px;box-shadow:0 0 30px rgba(255,255,255,.5)}
+#message{max-width:800px;margin:auto;white-space:pre-wrap;padding:20px;font-size:22px}
+button{padding:16px 30px;border:none;border-radius:40px;font-size:20px}
+.heart{position:fixed;bottom:-20px}.heart{animation:f 8s linear}.heart{color:#fff}@keyframes f{to{transform:translateY(-110vh);opacity:0}}
+</style></head><body><h1 style="font-family:'Great Vibes';font-size:64px">For My Beautiful Helena ❤️</h1><img src="helena.jpg"><div id="message"></div><button onclick="window.open('https://youtu.be/2Vv-BfVoq4g')">🎵 Play Our Song</button><h2 style="font-family:'Great Vibes'">Forever Yours,<br>Chris ❤️</h2><script>
+const t=`I will never regret choosing you as my loyal companion, my love, and my hope.
+
+You make me want to continue my way no matter how hard it gets sometimes.
+
+When I look at you I see all the best things in my life.
+
+I love you forever, Helena. ❤️`;let i=0;function w(){if(i<t.length){message.textContent+=t[i++];setTimeout(w,40)}}w();setInterval(()=>{let h=document.createElement('div');h.className='heart';h.textContent='❤️';h.style.left=Math.random()*100+'vw';h.style.fontSize=(20+Math.random()*30)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),8000)},300);
+</script></body></html>
